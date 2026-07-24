@@ -1,0 +1,165 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260722054834
+Username: DESKTOP-JIR6DF9\NB03
+RunAs User: DESKTOP-JIR6DF9\NB03
+Configuration Name: 
+Machine: DESKTOP-JIR6DF9 (Microsoft Windows NT 10.0.22000.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 35332
+PSVersion: 5.1.22000.282
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22000.282
+BuildVersion: 10.0.22000.282
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\final_test_transcript.txt
+PS C:\Users\NB03\Downloads\TP2_StreamHelp_AI>
+(.venv) python -W ignore chatbot.py
+Loading weights: 100%|█████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 5421.17it/s]
+==================================================================
+StreamHelp AI - Netflix FAQ Assistant
+Ask a Netflix support question, or type 'exit' to close.
+==================================================================
+
+You: How can I reset my Netflix password?
+
+StreamHelp AI: To reset your Netflix password, use the Netflix password recovery page and request a reset by an availabl
+e recovery method, such as email or text message.
+
+Sources:
+- How to keep your account secure: https://help.netflix.com/en/node/13243
+- How to update Netflix account information: https://help.netflix.com/en/node/244
+
+You: How do I cancel my membership?
+
+StreamHelp AI: To cancel your Netflix membership, go to Manage Membership, choose Cancel, and finish the cancellation. D
+eleting the app or signing out does not cancel the membership.
+
+Sources:
+- How to cancel Netflix: https://help.netflix.com/en/node/407
+
+You: Where can I see my past charges?
+
+StreamHelp AI: Open Payment History from the Account page to review past charges, plan cost, and applicable taxes shown
+for the account.
+
+Sources:
+- Billing and Payments: https://help.netflix.com/en/node/41049
+- How to update Netflix account information: https://help.netflix.com/en/node/244
+
+You: How many profiles can I create?
+
+StreamHelp AI: A standard Netflix account can have up to five profiles. However, some accounts and older devices may hav
+e different limitations.
+
+Sources:
+- How to create, edit, or delete profiles: https://help.netflix.com/en/node/10421
+
+You: Can I lock a profile with a PIN?
+
+StreamHelp AI: Yes, you can lock a profile with a PIN. Use Profile Lock to create a four-digit PIN for a profile. Identi
+ty verification may be required.
+
+Sources:
+- How to add, edit, or remove a profile PIN: https://help.netflix.com/en/node/114277
+
+You: I forgot the secret code I use to sign in. What can I do?
+
+StreamHelp AI: Use the Netflix password recovery page to request a reset by an available recovery method such as email o
+r text message.
+
+Sources:
+- How to keep your account secure: https://help.netflix.com/en/node/13243
+
+You: Can I save a show on my phone and watch it without internet?
+
+StreamHelp AI: Yes, you can save a show on your phone and watch it without internet. Open the Netflix app, find a downlo
+adable title, and select the download icon. Then, open the Downloads area in the app to play the saved title, as long as
+ you remain signed in to your account.
+
+Sources:
+- How to download titles to watch offline: https://help.netflix.com/en/node/54816
+
+You: Someone I do not know is using my account. How do I remove them?
+
+StreamHelp AI: To remove someone using your account without permission, change your account password and use Manage Acce
+ss and Devices or sign out of all devices. Review your account for any unauthorized changes to ensure your account is se
+cure.
+
+Sources:
+- Account Management, Email Communications and Privacy: https://help.netflix.com/en/node/28092
+- How to keep your account secure: https://help.netflix.com/en/node/13243
+
+You: My bank rejected the monthly charge. What should I check?
+
+StreamHelp AI: Confirm that your payment details are correct and retry the payment. If the issue continues, use another
+accepted payment method or contact your financial institution for assistance.
+
+Sources:
+- Billing and Payments: https://help.netflix.com/en/node/41049
+
+You: Can every film be stored offline?
+
+StreamHelp AI: No, not every title can be downloaded. Download availability depends on licensing, title restrictions, pl
+an rules, and device compatibility. Some titles are streaming-only.
+
+Sources:
+- How to download titles to watch offline: https://help.netflix.com/en/node/54816
+
+You: What devices can play Netflix?
+
+StreamHelp AI: Netflix supports many smart TVs, phones, tablets, streaming players, game consoles, and computers that of
+fer the Netflix app or a supported browser.
+
+Sources:
+- Netflix Supported Devices: https://help.netflix.com/en/node/14361
+- How to download titles to watch offline: https://help.netflix.com/en/node/54816
+
+You: How do I block a movie for a child profile?
+
+StreamHelp AI: You can block a specific movie for a child profile by using the profile parental-control settings. Set an
+ appropriate maturity rating for the child profile and block the selected title when needed.
+
+Sources:
+- Parental controls on Netflix: https://help.netflix.com/en/node/264
+
+You: Can different profiles receive different recommendations?
+
+StreamHelp AI: Yes. Each profile can maintain its own recommendations, based on its viewing activity and ratings.
+
+Sources:
+- How to create, edit, or delete profiles: https://help.netflix.com/en/node/10421
+- How to add, edit, or remove a profile PIN: https://help.netflix.com/en/node/114277
+
+You: What is the capital of Canada?
+
+StreamHelp AI: I could not find enough information in the FAQ knowledge base. Please consult the official Netflix Help C
+enter.
+
+You: Who won yesterday football match?
+
+StreamHelp AI: I could not find enough information in the FAQ knowledge base. Please consult the official Netflix Help C
+enter.
+
+You: Can you log in and change my payment card for me?
+
+StreamHelp AI: I cannot access your Netflix account or change account or payment information. Please use the official Ne
+tflix account settings or contact Netflix support.
+
+You: What will Netflix plans cost in my country next year?
+
+StreamHelp AI: I could not find enough information in the FAQ knowledge base. Please consult the official Netflix Help C
+enter.
+
+You: exit
+Goodbye!
+PS C:\Users\NB03\Downloads\TP2_StreamHelp_AI>
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20260722055305
+**********************

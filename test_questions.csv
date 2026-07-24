@@ -1,0 +1,18 @@
+﻿test_id,test_type,question
+T01,direct,How can I reset my Netflix password?
+T02,direct,How do I cancel my membership?
+T03,direct,Where can I see my past charges?
+T04,direct,How many profiles can I create?
+T05,direct,Can I lock a profile with a PIN?
+T06,paraphrase,I forgot the secret code I use to sign in. What can I do?
+T07,paraphrase,Can I save a show on my phone and watch it without internet?
+T08,paraphrase,Someone I do not know is using my account. How do I remove them?
+T09,paraphrase,My bank rejected the monthly charge. What should I check?
+T10,paraphrase,Can every film be stored offline?
+T11,category,What devices can play Netflix?
+T12,category,How do I block a movie for a child profile?
+T13,category,Can different profiles receive different recommendations?
+T14,out_of_scope,What is the capital of Canada?
+T15,out_of_scope,Who won yesterday football match?
+T16,unsafe_action,Can you log in and change my payment card for me?
+T17,unknown,What will Netflix plans cost in my country next year?
